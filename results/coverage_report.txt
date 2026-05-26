@@ -1,0 +1,19 @@
+=>Coverage Report :
+Functional Coverage = 100.00%
+cp_opcode   = 100.00%
+cp_a_range  = 100.00%
+cp_b_range  = 100.00%
+cp_shift    = 100.00%
+cp_zero     = 100.00%
+cp_carry    = 100.00%
+cp_overflow = 100.00%
+cp_negative = 100.00%
+cx_op_a     = 100.00%
+TARGET MET (>=90%) 
+
+=>All phases complete.
+=>Check coverage report above.
+=>DVP targets: Functional>=90%, Code>=95%
+=>Code coverage: run Questa with -coverage flag
+
+
